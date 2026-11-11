@@ -1,19 +1,11 @@
-# Third-party notices
+# Third-party license notices
 
-The original application source is under the MIT License in LICENSE.
+Original application code is covered by the project's MIT license.
 
-- pygame-ce 2.5.8 — LGPL 2.1 or later. https://pyga.me/
-  Source and license: https://github.com/pygame-community/pygame-ce
-  pygame-ce ships SDL and other dependencies under their respective notices.
-- NumPy 2.2.6 — BSD-3-Clause plus bundled dependency notices.
-  https://numpy.org/ ; https://github.com/numpy/numpy
-- DejaVu fonts — Bitstream Vera and DejaVu terms: assets/FONT-LICENSE.txt.
-- PyInstaller — GPL with an exception permitting distribution of built
-  applications under their own licenses.
-  https://pyinstaller.org/en/stable/license.html
+- pygame-ce 2.5.8 — LGPL 2.1 or later; bundled SDL and other components retain their own notices.
+- NumPy 2.2.6 — BSD-3-Clause and bundled dependency notices.
+- DejaVu fonts — Bitstream Vera and DejaVu terms in `assets/FONT-LICENSE.txt`.
+- PyInstaller — GPL with an exception allowing built applications to use their own licenses.
 - Python runtime — Python Software Foundation license.
-  https://docs.python.org/3/license.html
 
-Available package and runtime notices are copied to third_party_licenses/.
-Libraries are bundled unmodified. Editable application source and build scripts
-are included in this archive.
+Existing package/runtime notices are stored in `third_party_licenses/`. Libraries are distributed unmodified. Editable application source and build scripts are included.

@@ -1,23 +1,22 @@
-# DAVA KO'Z 01
+# DAVA Binary Eye
 
-Linux va Windows terminalida faqat 0 va 1 belgilaridan ko'z animatsiyasi.
-Qorachiq harakatlanadi, qovoqlar yumilib-ochiladi.
+An animated eye made only of 0s, 1s and spaces, with moving pupils and blinking eyelids.
 
-![Ko'z animatsiyasi](../docs/images/terminal-eye.gif)
+![Binary eye](../docs/images/terminal-eye.gif)
+
+## Run
+
+Python 3.9+; no extra packages.
 
 ```bash
 python3 DAVA_KOZ_01.py
-```
-
-Windowsda: `py DAVA_KOZ_01.py`.
-Python 3.9+ kerak; qo'shimcha paketlar kerak emas.
-
-```bash
 python3 DAVA_KOZ_01.py --color green
 python3 DAVA_KOZ_01.py --color blue --fps 30
 python3 DAVA_KOZ_01.py --snapshot --no-color --size 120x40 --time 8
 ```
 
-Space: pauza; C: rang; +/-: masshtab; [/]: tezlik; R: tiklash; Q yoki Ctrl+C: chiqish.
+On Windows use `py` instead of `python3`.
 
-Asosiy qo'llanma va qolgan variantlar: [README](../README.md).
+Space pauses; C changes color; +/- scales; [/ ] changes speed; R resets; Q or Ctrl+C exits.
+
+[All project modes](../README.md)
