@@ -51,7 +51,7 @@ jobs:
           $process = Start-Process -FilePath "desktop/dist/DAVA_Space_Studio.exe" -ArgumentList "--headless --fresh --frames 3 --screenshot desktop-build-smoke.png" -Wait -PassThru
           if ($process.ExitCode -ne 0) { throw "Desktop application failed: $($process.ExitCode)" }
           if (!(Test-Path desktop-build-smoke.png)) { throw "Desktop screenshot missing" }
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: DAVA-Applications-${{ runner.os }}-x64
           path: |
